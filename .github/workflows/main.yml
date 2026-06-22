@@ -23,7 +23,7 @@ jobs:
           - '3.4'
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Set up Ruby
@@ -48,7 +48,7 @@ jobs:
         # Rails 8 requires Ruby >= 3.2 — all combinations valid for our stack.
         # Rails 7.1 supports Ruby 3.0+, so all matrix cells are valid.
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Set up Ruby
